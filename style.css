@@ -1,0 +1,165 @@
+div {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+a 	{
+	line-height: 0;
+}
+
+.headercontainer	{
+	height: 200px;
+	width: 1900px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid;
+}
+
+.headertophalf	{
+	height: 150px;
+	width: 1800px;
+	position: absolute;
+	top: 0px;
+}
+
+.headertitle	{
+	font-size:  100px;
+}
+
+.headerth1	{
+	height: 100%;
+	width: 1600px;
+	position: absolute;
+	left: 0px;
+}
+
+.headerth2	{
+	height: 100%;
+	width: 100px;
+	position: absolute;
+	left: 1600px;
+}
+
+.headerth3	{
+	height: 100%;
+	width: 100px;
+	position: absolute;
+	left: 1700px;
+}
+
+.headerbottomhalf	{
+	height: 50px;
+	width: 1800px;
+	position: absolute;
+	top: 150px;
+}
+
+.headerbh1	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 0px;
+	border: 1px solid;
+}
+
+.headerbh2	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 12.5%;
+	border: 1px solid;
+}
+
+.headerbh3	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 25%;
+	border: 1px solid;
+}
+
+.headerbh4	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 37.5%;
+	border: 1px solid;
+}
+
+.headerbh5	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 50%;
+	border: 1px solid;
+}
+
+.headerbh6	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 62.5%;
+	border: 1px solid;
+}
+
+.headerbh7	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 75%;
+	border: 1px solid;
+}
+
+.headerbh8	{
+	height: 100%;
+	width: 12.5%;
+	position: absolute;
+	left: 87.5%;
+	border: 1px solid;
+}
+
+.maincontainer	{
+	width: 1900px;
+	position: absolute;
+	top: 220px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.mainsidebar	{
+	width: 200px;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	border: 1px solid;
+	padding: 10px;
+}
+
+.sidebartitle {
+	text-align: center;
+}
+
+.maincontent	{
+	width: 1660px;
+	position: absolute;
+	left: 220px;
+	border: 1px solid;
+	padding: 10px;
+}
+
+.contenttitle {
+	text-align: center;
+}
+
+.contentbodycentered	{
+	display: flex;
+	text-align:	center;
+	justify-content: center;
+	
+}
+
+.contentbody	{
+}
